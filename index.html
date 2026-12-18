@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b0b0b">
+    <title>Remote PC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- LOGIN -->
+    <div class="login-screen" id="loginScreen">
+        <div class="login-card">
+
+            <div class="logo">PC</div>
+
+            <h1>Remote PC</h1>
+            <p class="subtitle">For python.sys</p>
+
+            <form id="loginForm">
+
+                <label for="password">Auth Code</label>
+
+                <div class="password-box">
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Input Auth Code"
+                        autocomplete="current-password"
+                        required
+                    >
+
+                    <button type="button" id="togglePassword">
+                        Show
+                    </button>
+                </div>
+
+                <p class="error" id="error"></p>
+
+                <button class="primary-btn" type="submit">
+                    Login
+                </button>
+
+            </form>
+
+            <div class="login-footer">
+                <p class="footer">Remote PC</p>
+                <p class="footer">Made by python.sys</p>
+                <p class="footer disclaimer">
+                    Hi admins watching. I made this purely for free time
+                    and half days when authorised to play games.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- DASHBOARD -->
+    <main class="dashboard hidden" id="dashboard">
+
+        <!-- HEADER -->
+        <header>
+
+            <div class="brand">
+                <div class="small-logo">PC</div>
+                <span>Remote PC</span>
+            </div>
+
+            <button id="logout" class="logout-btn">
+                Logout
+            </button>
+
+        </header>
+
+
+        <!-- WELCOME -->
+        <section class="welcome">
+
+            <p class="eyebrow">REMOTE CONTROL</p>
+
+            <h1>Your PC Dashboard</h1>
+
+            <p>Manage and access your registered devices.</p>
+
+        </section>
+
+
+        <!-- DEVICES -->
+        <section class="devices-section">
+
+            <div class="devices-heading">
+
+                <div>
+                    <h2>Your Devices</h2>
+                    <p class="section-description">
+                        Devices registered to your account
+                    </p>
+                </div>
+
+                <button
+                    id="refreshDevices"
+                    class="secondary-btn"
+                    type="button"
+                >
+                    Refresh
+                </button>
+
+            </div>
+
+
+            <!-- DEVICE LIST -->
+            <div id="deviceList">
+
+                <div class="device-message">
+                    Loading devices...
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+            Remote PC · Made by python.sys
+        </footer>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
